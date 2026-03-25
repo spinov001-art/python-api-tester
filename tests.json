@@ -1,0 +1,6 @@
+[
+    {"method": "GET", "url": "https://api.github.com", "expected_status": 200},
+    {"method": "GET", "url": "https://httpbin.org/get", "expected_status": 200},
+    {"method": "POST", "url": "https://httpbin.org/post", "data": {"test": true}, "expected_status": 200},
+    {"method": "GET", "url": "https://httpbin.org/status/404", "expected_status": 404}
+]
